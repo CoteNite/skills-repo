@@ -1,0 +1,11 @@
+{
+  "actions": [
+    {"type": "browser_open", "params": {"url": "https://demo.playwright.dev/todomvc/", "wait_load": true}},
+    {"type": "browser_wait", "params": {"seconds": 1}},
+    {"type": "browser_fill", "params": {"selector": "input.new-todo", "selector_type": "css", "value": "Learn AI form automation"}},
+    {"type": "browser_press", "params": {"selector": "input.new-todo", "selector_type": "css", "key": "Enter"}},
+    {"type": "browser_fill", "params": {"selector": "input.new-todo", "selector_type": "css", "value": "Build cool projects"}},
+    {"type": "browser_press", "params": {"selector": "input.new-todo", "selector_type": "css", "key": "Enter"}},
+    {"type": "browser_screenshot", "params": {"path": "todo_result.png", "full_page": false}}
+  ]
+}
